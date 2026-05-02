@@ -1,0 +1,158 @@
+/* Configuración básica */
+body {
+    background-color: #0b0f1a; /* Azul muy oscuro */
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Estilo de la Navegación */
+.barra-navegacion {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.barra-navegacion nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* El Banner de arriba */
+.banner-principal {
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+
+.contenido-banner {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.resaltado {
+    color: #00d2ff; /* Color cian brillante */
+}
+
+.boton-explorar {
+    background-color: transparent;
+    border: 2px solid #00d2ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* Las Tarjetas de Productos */
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Para que bajen si no caben (móvil) */
+}
+
+.tarjeta {
+    background-color: rgba(255, 255, 255, 0.05); /* Transparente */
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    position: relative;
+}
+
+/* Efecto cuando pasas el ratón (Hover) */
+.tarjeta:hover {
+    border-color: #00d2ff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.etiqueta-oferta {
+    background-color: red;
+    font-size: 10px;
+    padding: 3px 7px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 5px;
+}
+
+.envio-gratis {
+    color: #00ff88; /* Verde brillante */
+    font-size: 12px;
+}
+
+/* Estilo de los botones de filtro */
+.boton-filtro {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.boton-filtro.activo {
+    background-color: #444;
+}
+/* --- BUSCA ESTA CLASE EN TU ARCHIVO Y ACTUALÍZALA --- */
+.imagen-teclado {
+    /* 1. TAMAÑO: Hacemos la imagen más pequeña */
+    width: 100%;             /* Se adapta a su contenedor, pero... */
+    max-width: 350px;        /* ¡NUEVO! Reducimos el ancho máximo para que sea más pequeña */
+    height: auto;            /* Mantiene la proporción */
+    
+    /* 2. FORMA: Redondeamos los bordes */
+    border-radius: 15px;     /* ¡NUEVO! Bordes redondeados para suavizar la forma */
+    overflow: hidden;        /* ¡NUEVO! Asegura que la imagen no se salga de los bordes redondeados */
+
+    /* EFECTOS Y POSICIONAMIENTO (se mantienen o ajustan) */
+    display: block;          /* Evita espacios extraños */
+    transform: rotate(-3deg); /* Reducimos un poco el giro para que se vea más ordenado */
+    
+    /* Sombra con color neón (ajustada para el nuevo tamaño) */
+    filter: drop-shadow(0 10px 20px rgba(0, 210, 255, 0.25));
+    
+    /* ANIMACIÓN (opcional) */
+    transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el ratón (ajustado para los nuevos valores) */
+.imagen-teclado:hover {
+    transform: rotate(0deg) scale(1.03); /* Se endereza y crece solo un poquito */
+    filter: drop-shadow(0 15px 25px rgba(0, 210, 255, 0.35)); /* Más brillo */
+}
+/* Ajuste para las imágenes de los auriculares en las tarjetas */
+.tarjeta img {
+    /* 1. Control de tamaño */
+    width: 100%;            /* Ocupa el ancho de la tarjeta */
+    height: 180px;          /* Altura fija para que todas las tarjetas midan lo mismo */
+    
+    /* 2. Ajuste de contenido (IMPORTANTE) */
+    object-fit: contain;    /* Mantiene la proporción sin recortar la imagen */
+    
+    /* 3. Estética */
+    margin-bottom: 15px;    /* Espacio entre la imagen y el texto */
+    transition: transform 0.3s ease; /* Suaviza la animación del hover */
+    
+    /* 4. Limpieza de fondo (si las imágenes tienen fondos distintos) */
+    background-color: transparent;
+}
+
+/* Efecto visual al pasar el mouse por la tarjeta */
+.tarjeta:hover img {
+    transform: scale(1.1);  /* Hace un pequeño zoom a la imagen */
+}
+
+/* Ajuste específico para el contenedor de las tarjetas */
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;   /* Hace que todas las tarjetas tengan la misma altura */
+    gap: 25px;
+    padding: 20px;
+}
